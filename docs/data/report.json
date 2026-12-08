@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-08T03:09:51+00:00",
-  "data_cutoff": "2026-12-07T22:08-05:00",
-  "window_label": "Form 4 transactions filed on Dec 6 and Dec 7.",
+  "generated_at_utc": "2026-12-08T15:28:18+00:00",
+  "data_cutoff": "2026-12-08T10:25-05:00",
+  "window_label": "Form 4 transactions filed on Dec 7 and Dec 8.",
   "universe": {
     "constituents_monitored": 503
   },
@@ -32,20 +32,22 @@
     ]
   },
   "trailing_4wk_avg": {
-    "purchase_count": 33.8,
-    "purchase_value": 95184674.70799999,
-    "purchase_value_display": "$95.2M",
-    "sale_count": 475.8,
-    "sale_value": 4837136446.266,
-    "sale_value_display": "$4.8B"
+    "purchase_count": 33.6,
+    "purchase_value": 95145323.50799999,
+    "purchase_value_display": "$95.1M",
+    "sale_count": 487.8,
+    "sale_value": 4905823038.316,
+    "sale_value_display": "$4.9B"
   },
-  "morning_read": "0 purchases and 98 sales qualified across 18 companies and 7 sector groups. Sale value exceeded purchase value, with cluster activity at 4 companies. The trailing four-week weekly average is 33.8 purchases and 475.8 sales.",
+  "morning_read": "0 purchases and 98 sales qualified across 18 companies and 7 sector groups. Sale value exceeded purchase value, with cluster activity at 4 companies. The trailing four-week weekly average is 33.6 purchases and 487.8 sales.",
   "data_health": {
     "companies_checked": 503,
     "filings_found": 110,
     "filings_parsed": 110,
-    "errors": 0,
-    "error_detail": []
+    "errors": 1,
+    "error_detail": [
+      "FAST: browse-edgar lookup failed (HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=25))"
+    ]
   },
   "transactions": [
     {
@@ -1292,29 +1294,6 @@
       "filing_url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000100/"
     },
     {
-      "ticker": "CHD",
-      "company": "CHURCH & DWIGHT CO INC /DE/",
-      "sector": "Consumer Staples",
-      "insider": "Saligram Ravichandra Krishnamurty",
-      "role": "Director",
-      "type": "S",
-      "tx_date": "2026-12-04",
-      "filed_date": "2026-12-07",
-      "shares": 11590.0,
-      "price": 113.25,
-      "value": 1312567.5,
-      "value_display": "$1.3M",
-      "ownership": "Indirect",
-      "shares_after": 3652.999,
-      "rule_10b5_1": false,
-      "amended": false,
-      "signals": [
-        "Director",
-        "$1M+"
-      ],
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/313927/000031392726000375/"
-    },
-    {
       "ticker": "CTSH",
       "company": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
       "sector": "Information Technology",
@@ -1338,6 +1317,29 @@
         "10b5-1"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1058290/000187287026000025/"
+    },
+    {
+      "ticker": "CHD",
+      "company": "CHURCH & DWIGHT CO INC /DE/",
+      "sector": "Consumer Staples",
+      "insider": "Saligram Ravichandra Krishnamurty",
+      "role": "Director",
+      "type": "S",
+      "tx_date": "2026-12-04",
+      "filed_date": "2026-12-07",
+      "shares": 11590.0,
+      "price": 113.25,
+      "value": 1312567.5,
+      "value_display": "$1.3M",
+      "ownership": "Indirect",
+      "shares_after": 3652.999,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "Director",
+        "$1M+"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/313927/000031392726000375/"
     },
     {
       "ticker": "FIX",
@@ -2406,29 +2408,6 @@
       "filing_url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000186/"
     },
     {
-      "ticker": "WAB",
-      "company": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "sector": "Industrials",
-      "insider": "Gaur Sameer",
-      "role": "Pres., Global Freight Services",
-      "type": "S",
-      "tx_date": "2026-12-04",
-      "filed_date": "2026-12-07",
-      "shares": 720.0,
-      "price": 298.8901,
-      "value": 215200.87,
-      "value_display": "$215.2K",
-      "ownership": "Direct",
-      "shares_after": 10265.0,
-      "rule_10b5_1": false,
-      "amended": false,
-      "signals": [
-        "Direct",
-        "$50K+"
-      ],
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/943452/000210904326000003/"
-    },
-    {
       "ticker": "VMRK",
       "company": "VIVMARK RESIDENTIAL",
       "sector": "Real Estate",
@@ -2475,6 +2454,29 @@
         "10b5-1"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000269/"
+    },
+    {
+      "ticker": "WAB",
+      "company": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "sector": "Industrials",
+      "insider": "Gaur Sameer",
+      "role": "Pres., Global Freight Services",
+      "type": "S",
+      "tx_date": "2026-12-04",
+      "filed_date": "2026-12-07",
+      "shares": 720.0,
+      "price": 298.8901,
+      "value": 215200.87,
+      "value_display": "$215.2K",
+      "ownership": "Direct",
+      "shares_after": 10265.0,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "Direct",
+        "$50K+"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/943452/000210904326000003/"
     }
   ]
 }
