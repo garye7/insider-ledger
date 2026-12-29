@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-28T23:32:11+00:00",
-  "data_cutoff": "2026-12-28T18:29-05:00",
-  "window_label": "Form 4 transactions filed on Dec 27 and Dec 28.",
+  "generated_at_utc": "2026-12-29T20:58:56+00:00",
+  "data_cutoff": "2026-12-29T15:56-05:00",
+  "window_label": "Form 4 transactions filed on Dec 28 and Dec 29.",
   "universe": {
     "constituents_monitored": 503
   },
@@ -12,45 +12,120 @@
       "value_display": "$0"
     },
     "sales": {
-      "count": 32,
-      "value": 38813229.22,
-      "value_display": "$38.8M"
+      "count": 60,
+      "value": 58575524.88,
+      "value_display": "$58.6M"
     },
-    "companies": 11,
-    "insiders": 14,
+    "companies": 15,
+    "insiders": 20,
     "sectors": 7,
-    "cluster_companies": 1,
+    "cluster_companies": 2,
     "dominant": "sale"
   },
   "highest_signal": {
-    "ticker": "DRI",
+    "ticker": "CRWD",
     "tags": [
-      "President, LongHorn Steakhouse",
+      "PRESIDENT AND CEO",
       "Direct",
-      "$250K+",
-      "Cluster (4 insiders)"
+      "$1M+",
+      "Cluster (2 insiders)",
+      "10b5-1"
     ]
   },
   "trailing_4wk_avg": {
-    "purchase_count": 11.5,
-    "purchase_value": 28545567.201666668,
-    "purchase_value_display": "$28.5M",
-    "sale_count": 306.5,
-    "sale_value": 815588291.04,
-    "sale_value_display": "$815.6M"
+    "purchase_count": 13.4,
+    "purchase_value": 34224704.124,
+    "purchase_value_display": "$34.2M",
+    "sale_count": 373.4,
+    "sale_value": 985393430.132,
+    "sale_value_display": "$985.4M"
   },
-  "morning_read": "0 purchases and 32 sales qualified across 11 companies and 7 sector groups. Sale value exceeded purchase value, with cluster activity at 1 company. The trailing four-week weekly average is 11.5 purchases and 306.5 sales.",
+  "morning_read": "0 purchases and 60 sales qualified across 15 companies and 7 sector groups. Sale value exceeded purchase value, with cluster activity at 2 companies. The trailing four-week weekly average is 13.4 purchases and 373.4 sales.",
   "data_health": {
     "companies_checked": 503,
-    "filings_found": 34,
-    "filings_parsed": 34,
-    "errors": 2,
+    "filings_found": 45,
+    "filings_parsed": 45,
+    "errors": 4,
     "error_detail": [
-      "MCD: browse-edgar lookup failed (HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=25))",
-      "OKE: browse-edgar lookup failed (HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=25))"
+      "FRT: browse-edgar lookup failed (HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=25))",
+      "LIN: browse-edgar lookup failed (HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=25))",
+      "MPC: browse-edgar lookup failed (HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=25))",
+      "WRB: browse-edgar lookup failed (HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=25))"
     ]
   },
   "transactions": [
+    {
+      "ticker": "AFL",
+      "company": "AFLAC INC",
+      "sector": "Financials",
+      "insider": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-29",
+      "shares": 10100.0,
+      "price": 116.24,
+      "value": 1174024.0,
+      "value_display": "$1.2M",
+      "ownership": "Indirect",
+      "shares_after": 49720384.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "10% Owner",
+        "$1M+",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/4977/000110465926141170/"
+    },
+    {
+      "ticker": "AFL",
+      "company": "AFLAC INC",
+      "sector": "Financials",
+      "insider": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-29",
+      "shares": 900.0,
+      "price": 116.74,
+      "value": 105066.0,
+      "value_display": "$105.1K",
+      "ownership": "Indirect",
+      "shares_after": 49719484.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "10% Owner",
+        "$50K+",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/4977/000110465926141170/"
+    },
+    {
+      "ticker": "AFL",
+      "company": "AFLAC INC",
+      "sector": "Financials",
+      "insider": "Japan Post Holdings Co., Ltd.",
+      "role": "10% Owner",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-29",
+      "shares": 10280.0,
+      "price": 115.24,
+      "value": 1184667.2,
+      "value_display": "$1.2M",
+      "ownership": "Indirect",
+      "shares_after": 49730484.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "10% Owner",
+        "$1M+",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/4977/000110465926141169/"
+    },
     {
       "ticker": "AFL",
       "company": "AFLAC INC",
@@ -148,6 +223,395 @@
       "filing_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000104/"
     },
     {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 563.0,
+      "price": 252.62,
+      "value": 142225.06,
+      "value_display": "$142.2K",
+      "ownership": "Direct",
+      "shares_after": 6877809.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$50K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 837.0,
+      "price": 254.08,
+      "value": 212664.96,
+      "value_display": "$212.7K",
+      "ownership": "Direct",
+      "shares_after": 6876972.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$50K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 1397.0,
+      "price": 255.03,
+      "value": 356276.91,
+      "value_display": "$356.3K",
+      "ownership": "Direct",
+      "shares_after": 6875575.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$250K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 4432.0,
+      "price": 256.11,
+      "value": 1135079.52,
+      "value_display": "$1.1M",
+      "ownership": "Direct",
+      "shares_after": 6871143.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$1M+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 2471.0,
+      "price": 256.75,
+      "value": 634429.25,
+      "value_display": "$634.4K",
+      "ownership": "Direct",
+      "shares_after": 6868672.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$250K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 300.0,
+      "price": 257.67,
+      "value": 77301.0,
+      "value_display": "$77.3K",
+      "ownership": "Direct",
+      "shares_after": 6868372.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$50K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 3147.0,
+      "price": 259.16,
+      "value": 815576.52,
+      "value_display": "$815.6K",
+      "ownership": "Direct",
+      "shares_after": 6865225.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$250K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 2751.0,
+      "price": 260.03,
+      "value": 715342.53,
+      "value_display": "$715.3K",
+      "ownership": "Direct",
+      "shares_after": 6862474.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$250K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 3157.0,
+      "price": 260.9,
+      "value": 823661.3,
+      "value_display": "$823.7K",
+      "ownership": "Direct",
+      "shares_after": 6859317.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$250K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 840.0,
+      "price": 261.87,
+      "value": 219970.8,
+      "value_display": "$220.0K",
+      "ownership": "Direct",
+      "shares_after": 6858477.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "$50K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Kurtz George",
+      "role": "PRESIDENT AND CEO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 105.0,
+      "price": 262.64,
+      "value": 27577.2,
+      "value_display": "$27.6K",
+      "ownership": "Direct",
+      "shares_after": 6858372.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "PRESIDENT AND CEO",
+        "Direct",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 600.0,
+      "price": 251.57,
+      "value": 150942.0,
+      "value_display": "$150.9K",
+      "ownership": "Direct",
+      "shares_after": 174441.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "CHIEF ACCOUNTING OFFICER",
+        "Direct",
+        "$50K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 2784.0,
+      "price": 252.73,
+      "value": 703600.32,
+      "value_display": "$703.6K",
+      "ownership": "Direct",
+      "shares_after": 171657.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "CHIEF ACCOUNTING OFFICER",
+        "Direct",
+        "$250K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 908.0,
+      "price": 253.5,
+      "value": 230178.0,
+      "value_display": "$230.2K",
+      "ownership": "Direct",
+      "shares_after": 170749.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "CHIEF ACCOUNTING OFFICER",
+        "Direct",
+        "$50K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "insider": "Saha Anurag",
+      "role": "CHIEF ACCOUNTING OFFICER",
+      "type": "S",
+      "tx_date": "2026-12-23",
+      "filed_date": "2026-12-28",
+      "shares": 1806.0,
+      "price": 254.45,
+      "value": 459536.7,
+      "value_display": "$459.5K",
+      "ownership": "Direct",
+      "shares_after": 168943.0,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "CHIEF ACCOUNTING OFFICER",
+        "Direct",
+        "$250K+",
+        "Cluster (2 insiders)",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/"
+    },
+    {
       "ticker": "DG",
       "company": "DOLLAR GENERAL CORP",
       "sector": "Consumer Staples",
@@ -174,6 +638,102 @@
       "ticker": "DRI",
       "company": "DARDEN RESTAURANTS INC",
       "sector": "Consumer Discretionary",
+      "insider": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-29",
+      "shares": 1207.0,
+      "price": 245.6908,
+      "value": 296548.8,
+      "value_display": "$296.5K",
+      "ownership": "Direct",
+      "shares_after": 62303.002,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "Direct",
+        "$250K+",
+        "Cluster (5 insiders)"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009879/"
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "sector": "Consumer Discretionary",
+      "insider": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-29",
+      "shares": 1660.0,
+      "price": 245.7002,
+      "value": 407862.33,
+      "value_display": "$407.9K",
+      "ownership": "Direct",
+      "shares_after": 60643.002,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "Direct",
+        "$250K+",
+        "Cluster (5 insiders)"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009879/"
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "sector": "Consumer Discretionary",
+      "insider": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-29",
+      "shares": 11067.0,
+      "price": 244.9988,
+      "value": 2711401.72,
+      "value_display": "$2.7M",
+      "ownership": "Direct",
+      "shares_after": 47576.002,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "Direct",
+        "$1M+",
+        "Cluster (5 insiders)"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009879/"
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "sector": "Consumer Discretionary",
+      "insider": "Burrowes Todd",
+      "role": "Group Pres, Pres, Chuy's",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-29",
+      "shares": 19793.0,
+      "price": 244.9838,
+      "value": 4848964.35,
+      "value_display": "$4.8M",
+      "ownership": "Direct",
+      "shares_after": 27783.002,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "Direct",
+        "$1M+",
+        "Cluster (5 insiders)"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009879/"
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "sector": "Consumer Discretionary",
       "insider": "Simon William S",
       "role": "Director",
       "type": "S",
@@ -191,7 +751,7 @@
         "Director",
         "Direct",
         "$50K+",
-        "Cluster (4 insiders)"
+        "Cluster (5 insiders)"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009855/"
     },
@@ -215,7 +775,7 @@
       "signals": [
         "Direct",
         "$50K+",
-        "Cluster (4 insiders)"
+        "Cluster (5 insiders)"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009851/"
     },
@@ -239,7 +799,7 @@
       "signals": [
         "Direct",
         "$250K+",
-        "Cluster (4 insiders)"
+        "Cluster (5 insiders)"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009851/"
     },
@@ -264,7 +824,7 @@
         "President, LongHorn Steakhouse",
         "Direct",
         "$250K+",
-        "Cluster (4 insiders)"
+        "Cluster (5 insiders)"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009849/"
     },
@@ -288,7 +848,7 @@
       "signals": [
         "President, LongHorn Steakhouse",
         "$50K+",
-        "Cluster (4 insiders)"
+        "Cluster (5 insiders)"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009849/"
     },
@@ -312,9 +872,33 @@
       "signals": [
         "Direct",
         "$1M+",
-        "Cluster (4 insiders)"
+        "Cluster (5 insiders)"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009847/"
+    },
+    {
+      "ticker": "GPC",
+      "company": "GENUINE PARTS CO",
+      "sector": "Consumer Discretionary",
+      "insider": "Hulett Jennifer",
+      "role": "EVP and Chief People Officer",
+      "type": "S",
+      "tx_date": "2026-12-29",
+      "filed_date": "2026-12-29",
+      "shares": 2420.0,
+      "price": 119.08,
+      "value": 288173.6,
+      "value_display": "$288.2K",
+      "ownership": "Direct",
+      "shares_after": 18891.0,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "EVP and Chief People Officer",
+        "Direct",
+        "$250K+"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/40987/000181336426000006/"
     },
     {
       "ticker": "HSY",
@@ -439,6 +1023,129 @@
         "10b5-1"
       ],
       "filing_url": "https://www.sec.gov/Archives/edgar/data/1645590/000158488326000018/"
+    },
+    {
+      "ticker": "INTU",
+      "company": "INTUIT INC.",
+      "sector": "Information Technology",
+      "insider": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 1247.0,
+      "price": 281.4823,
+      "value": 351008.43,
+      "value_display": "$351.0K",
+      "ownership": "Direct",
+      "shares_after": 5974.0806,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "EVP and CFO",
+        "Direct",
+        "$250K+",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/"
+    },
+    {
+      "ticker": "INTU",
+      "company": "INTUIT INC.",
+      "sector": "Information Technology",
+      "insider": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 2222.0,
+      "price": 282.9613,
+      "value": 628740.01,
+      "value_display": "$628.7K",
+      "ownership": "Direct",
+      "shares_after": 3752.0806,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "EVP and CFO",
+        "Direct",
+        "$250K+",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/"
+    },
+    {
+      "ticker": "INTU",
+      "company": "INTUIT INC.",
+      "sector": "Information Technology",
+      "insider": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 3023.0,
+      "price": 283.6888,
+      "value": 857591.24,
+      "value_display": "$857.6K",
+      "ownership": "Direct",
+      "shares_after": 729.0806,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "EVP and CFO",
+        "Direct",
+        "$250K+",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/"
+    },
+    {
+      "ticker": "INTU",
+      "company": "INTUIT INC.",
+      "sector": "Information Technology",
+      "insider": "Aujla Sandeep",
+      "role": "EVP and CFO",
+      "type": "S",
+      "tx_date": "2026-12-24",
+      "filed_date": "2026-12-28",
+      "shares": 493.547,
+      "price": 284.7812,
+      "value": 140552.91,
+      "value_display": "$140.6K",
+      "ownership": "Direct",
+      "shares_after": 235.5336,
+      "rule_10b5_1": true,
+      "amended": false,
+      "signals": [
+        "EVP and CFO",
+        "Direct",
+        "$50K+",
+        "10b5-1"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/"
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "sector": "Consumer Staples",
+      "insider": "FIKE CARIN L",
+      "role": "Vice President and Treasurer",
+      "type": "S",
+      "tx_date": "2026-12-28",
+      "filed_date": "2026-12-29",
+      "shares": 908.0,
+      "price": 69.75,
+      "value": 63333.0,
+      "value_display": "$63.3K",
+      "ownership": "Indirect",
+      "shares_after": 3098.0,
+      "rule_10b5_1": false,
+      "amended": false,
+      "signals": [
+        "Vice President and Treasurer",
+        "$50K+"
+      ],
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/56873/000170335926000012/"
     },
     {
       "ticker": "NUE",
